@@ -1,0 +1,142 @@
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    min-height: 100vh;    
+    background-image: url('../images/background.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: black;
+    overflow-x: hidden;
+}
+
+section{
+    margin: 10px;
+}
+
+li{
+    list-style: none;
+    margin-left: 10px;
+}
+
+dt{
+    margin: 10px;
+}
+
+dd{
+    margin-left: 10px;
+}
+
+.centralize{
+    display: flex;
+    justify-content: center;
+}
+
+.position-absolute{
+    position: absolute;
+    z-index: 1;
+}
+
+.perfil-photo{
+    border-radius: 50%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    border: solid 10px rgba(167, 108, 165, 0.589);
+    width: 200px;
+    margin: 20px;
+    
+}
+
+.container-color{
+    background-color: rgba(185, 147, 220, 0.405);
+    width: 900px;
+    height: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    font-size: large;
+    border: 5px solid transparent;
+    border-image: linear-gradient(45deg, #ff62d0, #ffcd62, #62ffff) 1; 
+    box-shadow: 10px 10px 10px 10px rgba(0, 0, 0, 0.5),
+inset 3px 3px 8px rgba(255, 255, 255, 0.7);
+}
+
+.footer-personalized{
+    position: fixed;
+    z-index: 1;
+    bottom: 0;
+    left: 0;
+    width: 100%;     
+    text-align: center;
+    padding: 10px 0;
+    background-color: #0e041f;
+    color: #efeaf3;
+}
+
+.container-footer-information{
+    display: flex;
+    flex-direction: row;
+}
+
+.icon-footer{
+    width: 50px;
+    padding: 10px;
+}
+
+.footer-divs{
+    display: flex;
+    justify-content: left;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: flex-start;
+    text-align: left;
+    color:#653d83;
+    font-weight: 600;
+    font-size: x-large;
+    margin-bottom: 10px;
+    padding: 5px 5px 0 20px;
+}
+
+.footer-divs a{
+    text-decoration: none;
+    color: #efeaf3;
+    font-size: large;
+    margin-left: 10px;
+}
+
+.footer-divs li{
+    list-style: none;
+}
+
+#candidate-information{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 100vw;
+    height: 100vh;
+}
+
+#resume{
+    position: absolute;
+    z-index: 1;
+    width: 80vw;
+    background-color: rgba(152, 73, 201, 0.338);
+    margin: 110vh 30px 30px 30px;
+    padding: 20px 20px 200px 20px;
+    border-radius: 15px;
+}
+
+@keyframes rotate-border {
+    from {
+        border-image-source: linear-gradient(45deg, #ff62d0, #ffcd62, #62ffff);
+    }
+    to {
+        border-image-source: linear-gradient(405deg, #ff62d0, #ffcd62, #62ffff);
+    }
+}
